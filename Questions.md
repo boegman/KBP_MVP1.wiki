@@ -17,3 +17,4 @@
 1. What do you think about our idea?
 1. Where do you think we can improve or add onto the idea?
 1. Would you recommend this platform to you're friends?
+1. How do you think we can increase the sales of South African ornaments?
