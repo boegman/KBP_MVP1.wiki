@@ -6,4 +6,10 @@
 
 # For Hotel Guest
 1. Would you like to see what local merchants are selling from your hotel room?
-1. After seeing what local merchants have available , would you like to purchase the local merchant's goods and have to delivered to the hotel you are staying in?
+1. After seeing what local merchants have available , would you like to purchase the local merchant's goods and have it to the hotel you are staying in?
+1. How would you like the payment of these good to take place? (cash at the reception desk, through the application, have the hotel bill you when you check out)
+
+
+# General at the end
+What do you think about our idea?
+Where do you think we can improve or add onto the idea?
