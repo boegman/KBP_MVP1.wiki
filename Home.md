@@ -1,12 +1,12 @@
 The Kent Beck Project, Team C's _first_ viable product wiki page.
 
-| Name | Email | Phone |
-| ------ | - | - |
-| Gean Boegman | GeanB@Ovationsgroup.com | 0835757602 |
+| Name             | Email                     | Phone        |
+| ---------------- | ------------------------- | ------------ |
+| Gean Boegman     | GeanB@Ovationsgroup.com   | 083 575 7602 |
 | Mike Breytenbach | mikebreytenbach@gmail.com | 082 531 0924 |
 | Prenevin Moodley | prenevin@psybergate.co.za | 082 517 3404 |
-| Pule Phafane | pule@openrobot.co.za | 072 815 1383 |
-| Tumbone Asukile | tumbone@gmail.com | 071 184 1090 |
+| Pule Phafane     | pule@openrobot.co.za      | 072 815 1383 |
+| Tumbone Asukile  | tumbone@gmail.com         | 071 184 1090 |
 
 ## Goals
 * Help the vendor to increase their sales.
