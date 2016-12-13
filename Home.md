@@ -1,12 +1,12 @@
 The Kent Beck Project, Team C's _first_ viable product wiki page.
 
-| Name        | Email |
-| ----------- |-------------|
-|Gean Boegman|GeanB@Ovationsgroup.com|
-|Mike Breytenbach|mikebreytenbach@gmail.com|
-|Prenevin Moodley|prenevin@psybergate.co.za|
-|Pule Phafane|pule@openrobot.co.za|
-|Tumbone Asukile|tumbone@gmail.com|
+| Name | Email | Phone |
+| - | - | - |
+|Gean Boegman|GeanB@Ovationsgroup.com|0835757602|
+|Mike Breytenbach|mikebreytenbach@gmail.com|082 531 0924|
+|Prenevin Moodley|prenevin@psybergate.co.za|082 517 3404
+|Pule Phafane|pule@openrobot.co.za|072 815 1383|
+|Tumbone Asukile|tumbone@gmail.com||
 
 ## Goals
 * Help the vendor to increase their sales.
