@@ -9,6 +9,8 @@
 1. After seeing what local merchants have available , would you like to purchase the local merchant's goods and have it to the hotel you are staying in?
 1. How would you like the payment of these good to take place? (cash at the reception desk, through the application, have the hotel bill you when you check out)
 
+#Street merchant
+1. If a hotel guest wanted to buy your goods, would you be able to deliver those goods to the hotel?
 
 # General at the end
 1. What do you think about our idea?
