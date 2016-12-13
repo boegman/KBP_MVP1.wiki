@@ -1,3 +1,3 @@
 # Riskiest assumptions
-* Will the vendors create and maintained an account
-* Will the reception be willing to promote or check in guests
+* The vendors create and maintained an account
+* The reception be willing to promote or check in guests
