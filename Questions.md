@@ -11,6 +11,7 @@
 
 #Street merchant
 1. If a hotel guest wanted to buy your goods, would you be able to deliver those goods to the hotel?
+1. Would you be willing to update you're product offerings on the internet?
 
 # General at the end
 1. What do you think about our idea?
