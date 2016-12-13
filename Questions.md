@@ -11,5 +11,5 @@
 
 
 # General at the end
-What do you think about our idea?
-Where do you think we can improve or add onto the idea?
+1. What do you think about our idea?
+1. Where do you think we can improve or add onto the idea?
