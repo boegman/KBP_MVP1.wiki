@@ -16,3 +16,4 @@
 # General at the end
 1. What do you think about our idea?
 1. Where do you think we can improve or add onto the idea?
+1. Would you recommend this platform to you're friends?
