@@ -2,12 +2,11 @@ The Kent Beck Project, Team C's _first_ viable product wiki page.
 
 | Name        | Email |
 | ----------- |-------------|
-| Tumbone Asukile | tumbone@gmail.com|
-|Mike Breytenbach|mikebreytenbach@gmail.com|
 |Gean Boegman|GeanB@Ovationsgroup.com|
+|Mike Breytenbach|mikebreytenbach@gmail.com|
 |Prenevin Moodley|prenevin@psybergate.co.za|
 |Pule Phafane|pule@openrobot.co.za|
-
+|Tumbone Asukile|tumbone@gmail.com|
 
 ## Goals
 * Help the vendor to increase their sales.
