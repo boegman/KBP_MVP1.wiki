@@ -1,0 +1,1 @@
+* Add a Collection for all the products, change hotels.products document to store product id's only.
